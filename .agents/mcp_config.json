@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "garmin": {
+      "url": "https://missingmcp.com/garmin/mcp"
+    }
+  }
+}
